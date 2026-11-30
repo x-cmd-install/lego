@@ -14,13 +14,13 @@ x install lego
 
 ## 代码洞察
 
-合计: **191,581** 行代码（覆盖前 5 种语言、共 **2768** 个文件）。
+合计: **191,827** 行代码（覆盖前 5 种语言、共 **2776** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 166,571 | 7,873 | 38,580 | 1632 |
-| Json | 16,029 | 0 | 8 | 821 |
-| Toml | 6,965 | 3 | 777 | 239 |
+| Go | 166,753 | 7,871 | 38,637 | 1632 |
+| Json | 16,091 | 0 | 8 | 829 |
+| Toml | 6,967 | 3 | 777 | 239 |
 | Xml | 1,317 | 0 | 7 | 66 |
 | Yaml | 259 | 6 | 30 | 10 |
 
@@ -30,7 +30,7 @@ x install lego
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 2/29 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/26 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Fuzzing** (0/10) — project is not fuzzed
 
@@ -42,92 +42,92 @@ x install lego
 
 ## 发布
 
-- **最新版本**: `v5.8.1` (2026-11-28)
-- **最近提交**: 2026-11-28
+- **最新版本**: `v5.8.2` (2026-11-30)
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 59 个
 
 ## 流行度
 
-- **Star**: 10,065 · **Fork**: 1,193 · **开放 issue**: 1,334 · **贡献者**: 423
+- **Star**: 10,065 · **Fork**: 1,192 · **开放 issue**: 1,336 · **贡献者**: 423
 
 ## 累计统计
 
-- **发布数**: 118 · **已合并 PR**: 1610 · **开放 PR**: 16 · **已关闭 issue**: 1248 · **开放 issue**: 86 · **提交数**: 2313
+- **发布数**: 119 · **已合并 PR**: 1614 · **开放 PR**: 15 · **已关闭 issue**: 1250 · **开放 issue**: 86 · **提交数**: 2317
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 46 | 3 | 30 | 3 | 42 |
-| last60d | 2026-09-30 | 4 | 72 | 4 | 53 | 3 | 78 |
-| 90d | 2026-08-31 | 8 | 90 | 5 | 68 | 5 | 102 |
-| last180d | 2026-06-02 | 12 | 123 | 5 | 105 | 13 | 145 |
-| 360d | 2025-12-04 | 28 | 392 | 8 | 207 | 18 | 486 |
-| last720d | 2024-12-09 | 43 | 572 | 10 | 313 | 28 | 715 |
+| 30d | 2026-10-31 | 4 | 50 | 2 | 32 | 2 | 46 |
+| last60d | 2026-10-01 | 5 | 76 | 2 | 55 | 3 | 82 |
+| 90d | 2026-09-01 | 8 | 92 | 4 | 69 | 5 | 106 |
+| last180d | 2026-06-03 | 12 | 126 | 4 | 107 | 13 | 149 |
+| 360d | 2025-12-05 | 29 | 394 | 7 | 208 | 18 | 490 |
+| last720d | 2024-12-10 | 44 | 575 | 9 | 315 | 28 | 719 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [lego_5.8.1_checksums.txt](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_5.8.1_checksums.txt) | 6.0 KiB | `other` |
-| [lego_v5.8.1_darwin_amd64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_darwin_amd64.tar.gz) | 14.9 MiB | `native/darwin/x64` |
-| [lego_v5.8.1_darwin_amd64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_darwin_amd64.tar.gz.sbom.json) | 352.1 KiB | `native/darwin/x64` |
-| [lego_v5.8.1_darwin_arm64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_darwin_arm64.tar.gz) | 13.9 MiB | `native/darwin/arm64` |
-| [lego_v5.8.1_darwin_arm64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_darwin_arm64.tar.gz.sbom.json) | 352.1 KiB | `native/darwin/arm64` |
-| [lego_v5.8.1_freebsd_386.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_386.tar.gz) | 13.5 MiB | `native/unknown` |
-| [lego_v5.8.1_freebsd_386.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_386.tar.gz.sbom.json) | 351.9 KiB | `other` |
-| [lego_v5.8.1_freebsd_amd64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_amd64.tar.gz) | 14.5 MiB | `native/linux/x64` |
-| [lego_v5.8.1_freebsd_amd64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_amd64.tar.gz.sbom.json) | 352.3 KiB | `other` |
-| [lego_v5.8.1_freebsd_arm64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_arm64.tar.gz) | 13.1 MiB | `native/linux/arm64` |
-| [lego_v5.8.1_freebsd_arm64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_arm64.tar.gz.sbom.json) | 352.3 KiB | `other` |
-| [lego_v5.8.1_freebsd_armv5.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_armv5.tar.gz) | 13.7 MiB | `native/linux/arm` |
-| [lego_v5.8.1_freebsd_armv5.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_armv5.tar.gz.sbom.json) | 352.3 KiB | `other` |
-| [lego_v5.8.1_freebsd_armv6.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_armv6.tar.gz) | 13.7 MiB | `native/linux/arm` |
-| [lego_v5.8.1_freebsd_armv6.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_armv6.tar.gz.sbom.json) | 352.3 KiB | `other` |
-| [lego_v5.8.1_freebsd_armv7.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_armv7.tar.gz) | 13.7 MiB | `native/linux/arm` |
-| [lego_v5.8.1_freebsd_armv7.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_freebsd_armv7.tar.gz.sbom.json) | 352.3 KiB | `other` |
-| [lego_v5.8.1_linux_386.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_386.tar.gz) | 13.6 MiB | `native/unknown` |
-| [lego_v5.8.1_linux_386.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_386.tar.gz.sbom.json) | 351.4 KiB | `other` |
-| [lego_v5.8.1_linux_amd64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_amd64.tar.gz) | 14.5 MiB | `native/linux/x64` |
-| [lego_v5.8.1_linux_amd64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_amd64.tar.gz.sbom.json) | 351.9 KiB | `native/linux/x64` |
-| [lego_v5.8.1_linux_arm64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_arm64.tar.gz) | 13.2 MiB | `native/linux/arm64` |
-| [lego_v5.8.1_linux_arm64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_arm64.tar.gz.sbom.json) | 351.9 KiB | `native/linux/arm64` |
-| [lego_v5.8.1_linux_armv5.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_armv5.tar.gz) | 13.7 MiB | `native/linux/arm` |
-| [lego_v5.8.1_linux_armv5.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_armv5.tar.gz.sbom.json) | 351.9 KiB | `native/linux/arm` |
-| [lego_v5.8.1_linux_armv6.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_armv6.tar.gz) | 13.7 MiB | `native/linux/arm` |
-| [lego_v5.8.1_linux_armv6.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_armv6.tar.gz.sbom.json) | 351.9 KiB | `native/linux/arm` |
-| [lego_v5.8.1_linux_armv7.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_armv7.tar.gz) | 13.7 MiB | `native/linux/arm` |
-| [lego_v5.8.1_linux_armv7.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_armv7.tar.gz.sbom.json) | 351.9 KiB | `native/linux/arm` |
-| [lego_v5.8.1_linux_mips64le_hardfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips64le_hardfloat.tar.gz) | 12.3 MiB | `native/unknown` |
-| [lego_v5.8.1_linux_mips64le_hardfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips64le_hardfloat.tar.gz.sbom.json) | 354.6 KiB | `other` |
-| [lego_v5.8.1_linux_mips64le_softfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips64le_softfloat.tar.gz) | 12.3 MiB | `native/unknown` |
-| [lego_v5.8.1_linux_mips64le_softfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips64le_softfloat.tar.gz.sbom.json) | 354.6 KiB | `other` |
-| [lego_v5.8.1_linux_mips64_hardfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips64_hardfloat.tar.gz) | 12.4 MiB | `native/unknown` |
-| [lego_v5.8.1_linux_mips64_hardfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips64_hardfloat.tar.gz.sbom.json) | 354.2 KiB | `other` |
-| [lego_v5.8.1_linux_mips64_softfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips64_softfloat.tar.gz) | 12.4 MiB | `native/unknown` |
-| [lego_v5.8.1_linux_mips64_softfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips64_softfloat.tar.gz.sbom.json) | 354.2 KiB | `other` |
-| [lego_v5.8.1_linux_mipsle_hardfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mipsle_hardfloat.tar.gz) | 12.6 MiB | `native/unknown` |
-| [lego_v5.8.1_linux_mipsle_hardfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mipsle_hardfloat.tar.gz.sbom.json) | 354.2 KiB | `other` |
-| [lego_v5.8.1_linux_mipsle_softfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mipsle_softfloat.tar.gz) | 12.6 MiB | `native/unknown` |
-| [lego_v5.8.1_linux_mipsle_softfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mipsle_softfloat.tar.gz.sbom.json) | 354.2 KiB | `other` |
-| [lego_v5.8.1_linux_mips_hardfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips_hardfloat.tar.gz) | 12.7 MiB | `native/unknown` |
-| [lego_v5.8.1_linux_mips_hardfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips_hardfloat.tar.gz.sbom.json) | 353.8 KiB | `other` |
-| [lego_v5.8.1_linux_mips_softfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips_softfloat.tar.gz) | 12.7 MiB | `native/unknown` |
-| [lego_v5.8.1_linux_mips_softfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_linux_mips_softfloat.tar.gz.sbom.json) | 353.8 KiB | `other` |
-| [lego_v5.8.1_openbsd_386.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_openbsd_386.tar.gz) | 13.5 MiB | `native/unknown` |
-| [lego_v5.8.1_openbsd_386.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_openbsd_386.tar.gz.sbom.json) | 351.9 KiB | `other` |
-| [lego_v5.8.1_openbsd_amd64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_openbsd_amd64.tar.gz) | 14.5 MiB | `native/linux/x64` |
-| [lego_v5.8.1_openbsd_amd64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_openbsd_amd64.tar.gz.sbom.json) | 352.3 KiB | `other` |
-| [lego_v5.8.1_openbsd_arm64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_openbsd_arm64.tar.gz) | 13.1 MiB | `native/linux/arm64` |
-| [lego_v5.8.1_openbsd_arm64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_openbsd_arm64.tar.gz.sbom.json) | 352.3 KiB | `other` |
-| [lego_v5.8.1_solaris_amd64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_solaris_amd64.tar.gz) | 14.5 MiB | `native/linux/x64` |
-| [lego_v5.8.1_solaris_amd64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_solaris_amd64.tar.gz.sbom.json) | 352.3 KiB | `other` |
-| [lego_v5.8.1_windows_386.zip](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_windows_386.zip) | 14.1 MiB | `native/win/x64` |
-| [lego_v5.8.1_windows_386.zip.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_windows_386.zip.sbom.json) | 343.5 KiB | `native/win/x64` |
-| [lego_v5.8.1_windows_amd64.zip](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_windows_amd64.zip) | 14.7 MiB | `native/win/x64` |
-| [lego_v5.8.1_windows_amd64.zip.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_windows_amd64.zip.sbom.json) | 344.0 KiB | `native/win/x64` |
-| [lego_v5.8.1_windows_arm64.zip](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_windows_arm64.zip) | 13.1 MiB | `native/win/arm64` |
-| [lego_v5.8.1_windows_arm64.zip.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.1/lego_v5.8.1_windows_arm64.zip.sbom.json) | 344.0 KiB | `native/win/arm64` |
+| [lego_5.8.2_checksums.txt](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_5.8.2_checksums.txt) | 6.0 KiB | `other` |
+| [lego_v5.8.2_darwin_amd64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_darwin_amd64.tar.gz) | 14.9 MiB | `native/darwin/x64` |
+| [lego_v5.8.2_darwin_amd64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_darwin_amd64.tar.gz.sbom.json) | 352.1 KiB | `native/darwin/x64` |
+| [lego_v5.8.2_darwin_arm64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_darwin_arm64.tar.gz) | 13.9 MiB | `native/darwin/arm64` |
+| [lego_v5.8.2_darwin_arm64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_darwin_arm64.tar.gz.sbom.json) | 352.1 KiB | `native/darwin/arm64` |
+| [lego_v5.8.2_freebsd_386.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_386.tar.gz) | 13.5 MiB | `native/unknown` |
+| [lego_v5.8.2_freebsd_386.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_386.tar.gz.sbom.json) | 351.9 KiB | `other` |
+| [lego_v5.8.2_freebsd_amd64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_amd64.tar.gz) | 14.5 MiB | `native/linux/x64` |
+| [lego_v5.8.2_freebsd_amd64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_amd64.tar.gz.sbom.json) | 352.3 KiB | `other` |
+| [lego_v5.8.2_freebsd_arm64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_arm64.tar.gz) | 13.1 MiB | `native/linux/arm64` |
+| [lego_v5.8.2_freebsd_arm64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_arm64.tar.gz.sbom.json) | 352.3 KiB | `other` |
+| [lego_v5.8.2_freebsd_armv5.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_armv5.tar.gz) | 13.7 MiB | `native/linux/arm` |
+| [lego_v5.8.2_freebsd_armv5.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_armv5.tar.gz.sbom.json) | 352.3 KiB | `other` |
+| [lego_v5.8.2_freebsd_armv6.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_armv6.tar.gz) | 13.7 MiB | `native/linux/arm` |
+| [lego_v5.8.2_freebsd_armv6.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_armv6.tar.gz.sbom.json) | 352.3 KiB | `other` |
+| [lego_v5.8.2_freebsd_armv7.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_armv7.tar.gz) | 13.7 MiB | `native/linux/arm` |
+| [lego_v5.8.2_freebsd_armv7.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_freebsd_armv7.tar.gz.sbom.json) | 352.3 KiB | `other` |
+| [lego_v5.8.2_linux_386.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_386.tar.gz) | 13.6 MiB | `native/unknown` |
+| [lego_v5.8.2_linux_386.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_386.tar.gz.sbom.json) | 351.4 KiB | `other` |
+| [lego_v5.8.2_linux_amd64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_amd64.tar.gz) | 14.5 MiB | `native/linux/x64` |
+| [lego_v5.8.2_linux_amd64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_amd64.tar.gz.sbom.json) | 351.9 KiB | `native/linux/x64` |
+| [lego_v5.8.2_linux_arm64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_arm64.tar.gz) | 13.2 MiB | `native/linux/arm64` |
+| [lego_v5.8.2_linux_arm64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_arm64.tar.gz.sbom.json) | 351.9 KiB | `native/linux/arm64` |
+| [lego_v5.8.2_linux_armv5.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_armv5.tar.gz) | 13.7 MiB | `native/linux/arm` |
+| [lego_v5.8.2_linux_armv5.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_armv5.tar.gz.sbom.json) | 351.9 KiB | `native/linux/arm` |
+| [lego_v5.8.2_linux_armv6.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_armv6.tar.gz) | 13.7 MiB | `native/linux/arm` |
+| [lego_v5.8.2_linux_armv6.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_armv6.tar.gz.sbom.json) | 351.9 KiB | `native/linux/arm` |
+| [lego_v5.8.2_linux_armv7.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_armv7.tar.gz) | 13.7 MiB | `native/linux/arm` |
+| [lego_v5.8.2_linux_armv7.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_armv7.tar.gz.sbom.json) | 351.9 KiB | `native/linux/arm` |
+| [lego_v5.8.2_linux_mips64le_hardfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips64le_hardfloat.tar.gz) | 12.3 MiB | `native/unknown` |
+| [lego_v5.8.2_linux_mips64le_hardfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips64le_hardfloat.tar.gz.sbom.json) | 354.6 KiB | `other` |
+| [lego_v5.8.2_linux_mips64le_softfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips64le_softfloat.tar.gz) | 12.3 MiB | `native/unknown` |
+| [lego_v5.8.2_linux_mips64le_softfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips64le_softfloat.tar.gz.sbom.json) | 354.6 KiB | `other` |
+| [lego_v5.8.2_linux_mips64_hardfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips64_hardfloat.tar.gz) | 12.4 MiB | `native/unknown` |
+| [lego_v5.8.2_linux_mips64_hardfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips64_hardfloat.tar.gz.sbom.json) | 354.2 KiB | `other` |
+| [lego_v5.8.2_linux_mips64_softfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips64_softfloat.tar.gz) | 12.4 MiB | `native/unknown` |
+| [lego_v5.8.2_linux_mips64_softfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips64_softfloat.tar.gz.sbom.json) | 354.2 KiB | `other` |
+| [lego_v5.8.2_linux_mipsle_hardfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mipsle_hardfloat.tar.gz) | 12.6 MiB | `native/unknown` |
+| [lego_v5.8.2_linux_mipsle_hardfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mipsle_hardfloat.tar.gz.sbom.json) | 354.2 KiB | `other` |
+| [lego_v5.8.2_linux_mipsle_softfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mipsle_softfloat.tar.gz) | 12.6 MiB | `native/unknown` |
+| [lego_v5.8.2_linux_mipsle_softfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mipsle_softfloat.tar.gz.sbom.json) | 354.2 KiB | `other` |
+| [lego_v5.8.2_linux_mips_hardfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips_hardfloat.tar.gz) | 12.7 MiB | `native/unknown` |
+| [lego_v5.8.2_linux_mips_hardfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips_hardfloat.tar.gz.sbom.json) | 353.8 KiB | `other` |
+| [lego_v5.8.2_linux_mips_softfloat.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips_softfloat.tar.gz) | 12.7 MiB | `native/unknown` |
+| [lego_v5.8.2_linux_mips_softfloat.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_linux_mips_softfloat.tar.gz.sbom.json) | 353.8 KiB | `other` |
+| [lego_v5.8.2_openbsd_386.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_openbsd_386.tar.gz) | 13.5 MiB | `native/unknown` |
+| [lego_v5.8.2_openbsd_386.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_openbsd_386.tar.gz.sbom.json) | 351.9 KiB | `other` |
+| [lego_v5.8.2_openbsd_amd64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_openbsd_amd64.tar.gz) | 14.5 MiB | `native/linux/x64` |
+| [lego_v5.8.2_openbsd_amd64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_openbsd_amd64.tar.gz.sbom.json) | 352.3 KiB | `other` |
+| [lego_v5.8.2_openbsd_arm64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_openbsd_arm64.tar.gz) | 13.1 MiB | `native/linux/arm64` |
+| [lego_v5.8.2_openbsd_arm64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_openbsd_arm64.tar.gz.sbom.json) | 352.3 KiB | `other` |
+| [lego_v5.8.2_solaris_amd64.tar.gz](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_solaris_amd64.tar.gz) | 14.5 MiB | `native/linux/x64` |
+| [lego_v5.8.2_solaris_amd64.tar.gz.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_solaris_amd64.tar.gz.sbom.json) | 352.3 KiB | `other` |
+| [lego_v5.8.2_windows_386.zip](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_windows_386.zip) | 14.1 MiB | `native/win/x64` |
+| [lego_v5.8.2_windows_386.zip.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_windows_386.zip.sbom.json) | 343.5 KiB | `native/win/x64` |
+| [lego_v5.8.2_windows_amd64.zip](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_windows_amd64.zip) | 14.7 MiB | `native/win/x64` |
+| [lego_v5.8.2_windows_amd64.zip.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_windows_amd64.zip.sbom.json) | 344.0 KiB | `native/win/x64` |
+| [lego_v5.8.2_windows_arm64.zip](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_windows_arm64.zip) | 13.2 MiB | `native/win/arm64` |
+| [lego_v5.8.2_windows_arm64.zip.sbom.json](https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_windows_arm64.zip.sbom.json) | 344.0 KiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -138,4 +138,4 @@ lego 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T09:14:02Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T10:40:57Z._
