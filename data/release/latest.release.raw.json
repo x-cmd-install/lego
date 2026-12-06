@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6114,
       "digest": "sha256:f1d999f4162985dff21817dddc8bd215566c0d81660198fa9de7333b22994841",
-      "download_count": 335,
+      "download_count": 787,
       "created_at": "2026-12-04T14:58:49Z",
       "updated_at": "2026-12-04T14:58:49Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_5.9.0_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 15750024,
       "digest": "sha256:3987313bd2e142495a0e0731a2cb49f4ff40f20bce7bfb4d92d7d18b8afe818f",
-      "download_count": 27,
+      "download_count": 33,
       "created_at": "2026-12-04T14:58:30Z",
       "updated_at": "2026-12-04T14:58:31Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 14633642,
       "digest": "sha256:d95c12b44704651b636887190df149616081b5d2060b88e7d84406f1da3b5d8d",
-      "download_count": 70,
+      "download_count": 154,
       "created_at": "2026-12-04T14:58:24Z",
       "updated_at": "2026-12-04T14:58:24Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 360997,
       "digest": "sha256:d7262db9c8ba15733c001483584506eabb40e4431e180487071ff4ebaf6d5d80",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-04T14:58:41Z",
       "updated_at": "2026-12-04T14:58:42Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_darwin_arm64.tar.gz.sbom.json"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 15343011,
       "digest": "sha256:996d191bd3684e812df703d8dd72cf4f8afe8965f41c5bf49da1f2df9904a793",
-      "download_count": 626,
+      "download_count": 1353,
       "created_at": "2026-12-04T14:58:16Z",
       "updated_at": "2026-12-04T14:58:17Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_linux_amd64.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 360779,
       "digest": "sha256:c7987c9b3765f6cc5c5360dd73267ca6a216bbd5d58dcb60c0d3f9a975038433",
-      "download_count": 10,
+      "download_count": 17,
       "created_at": "2026-12-04T14:58:38Z",
       "updated_at": "2026-12-04T14:58:38Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_linux_amd64.tar.gz.sbom.json"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 13908392,
       "digest": "sha256:3bce4a80ae89416ce3f31dc661e2a6e3c1e98e2c96217091f20bee46a9647dcc",
-      "download_count": 88,
+      "download_count": 175,
       "created_at": "2026-12-04T14:58:30Z",
       "updated_at": "2026-12-04T14:58:31Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_linux_arm64.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 14486863,
       "digest": "sha256:120c6e97889b6dafc9690bffd1a96e7497052a3c96187861f44a35417e97c22b",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-04T14:58:28Z",
       "updated_at": "2026-12-04T14:58:30Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_linux_armv7.tar.gz"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 14854154,
       "digest": "sha256:d78f02e64e28e95121f6f7e7176ef5e0d9368f47c841474c855971d37c080c4f",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-04T14:58:16Z",
       "updated_at": "2026-12-04T14:58:17Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_windows_386.zip"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 352256,
       "digest": "sha256:d765e3e56f3ff3e25e1119d3c8185b2156106355e5c80bbeb7caf7aafe7b1c3f",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-04T14:58:37Z",
       "updated_at": "2026-12-04T14:58:38Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_windows_386.zip.sbom.json"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 15499644,
       "digest": "sha256:26c4856233de4a4a56bda21dd77c2fd8a5580f7f595f8e897d7d587ff5ce58eb",
-      "download_count": 198,
+      "download_count": 438,
       "created_at": "2026-12-04T14:58:25Z",
       "updated_at": "2026-12-04T14:58:26Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_windows_amd64.zip"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 13873338,
       "digest": "sha256:f534ec3aa210eb63460f55093ea0ef956353dedeeb8b1102549a4470905cb0f6",
-      "download_count": 35,
+      "download_count": 41,
       "created_at": "2026-12-04T14:58:18Z",
       "updated_at": "2026-12-04T14:58:18Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_windows_arm64.zip"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 352680,
       "digest": "sha256:627f8f9def40cea9d824344029618cd463969206bf4f6c684c97576e2e585441",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-04T14:58:38Z",
       "updated_at": "2026-12-04T14:58:39Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_windows_arm64.zip.sbom.json"
@@ -2166,13 +2166,13 @@
   "body": "lego is an independent, free, and open-source project, if you value it, consider [supporting it](https://donate.ldez.dev)! ❤️\n\nEverybody thinks that the others will donate, but in the end, nobody does.\n\nSo if you think that lego is worth it, please consider [donating](https://donate.ldez.dev).\n\nFor key updates, see the [changelog](https://github.com/go-acme/lego/blob/HEAD/CHANGELOG.md#v590).\n\n## Changelog\n* 55a4d388734d336e84479957373a386945a7ef94  Add DNS provider for Cloud.ru Evolution (#3439)\n* f9ff3400b6d8c2ba306aeea1055ad30abcca2b88 Add DNS provider for Contabo (#3429)\n* 7b4cd87b83939e352a116571db870a0ec82ce5ec Add DNS provider for Muumuu Domain (#3435)\n* 5e53d16d723836056b5740ce077341cee13b6e44 Add DNS provider for Nanelo (#3437)\n* 42ca89736b50ebf4deb7a2d07c4f8511064d54df Add DNS provider for NodeRings (#3421)\n* 92332dafbf6099eae35818d036fb184de10310b8 Add DNS provider for Noris Network (#3433)\n* 3a8bfaa7051f5c9cec71887e85f5b0bf3422a0a1 Add DNS provider for site.eu (#3431)\n* 484732625a8cf9b1dd61db739d73b808cd768136 Add DNS providers for Gransy related brands (#3434)\n* 679fc0d8ff583a6bba6eaaf64ee73befbc908930 dinahosting: fix error handling (#3430)\n* 682cda039c6395d7c1fcaa77d90e5ad361437654 feat(cli): use EC384 (P384) as default key types (#3441)\n\n",
   "reactions": {
     "url": "https://api.github.com/repos/go-acme/lego/releases/469310282/reactions",
-    "total_count": 2,
+    "total_count": 3,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 2,
+    "heart": 3,
     "rocket": 0,
     "eyes": 0
   }
