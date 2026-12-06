@@ -14,14 +14,14 @@ x install lego
 
 ## Code insight
 
-Total: **200,805** lines of code across **2949** files in the top 5 languages.
+Total: **200,999** lines of code across **2972** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 174,614 | 8,215 | 40,561 | 1716 |
-| Json | 16,610 | 0 | 8 | 883 |
+| Go | 174,118 | 8,204 | 40,566 | 1716 |
+| Json | 16,630 | 0 | 8 | 886 |
 | Toml | 7,291 | 3 | 822 | 254 |
-| Xml | 1,591 | 0 | 7 | 86 |
+| Xml | 2,261 | 0 | 7 | 106 |
 | Yaml | 259 | 6 | 30 | 10 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.9.0` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-06
 - **Assets in release**: 59
 
 ## Popularity
 
-- **Stars**: 10,071 · **Forks**: 1,192 · **Open issues**: 1,341 · **Contributors**: 423
+- **Stars**: 10,074 · **Forks**: 1,193 · **Open issues**: 1,342 · **Contributors**: 423
 
 ## Totals (cumulative)
 
-- **Releases**: 120 · **Merged PRs**: 1627 · **Open PRs**: 14 · **Closed issues**: 1257 · **Open issues**: 84 · **Commits**: 2331
+- **Releases**: 120 · **Merged PRs**: 1630 · **Open PRs**: 14 · **Closed issues**: 1258 · **Open issues**: 84 · **Commits**: 2334
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 5 | 55 | 0 | 33 | 1 | 60 |
-| last60d | 2026-10-06 | 6 | 86 | 1 | 57 | 2 | 96 |
-| 90d | 2026-09-06 | 9 | 102 | 2 | 70 | 3 | 120 |
-| last180d | 2026-06-08 | 13 | 139 | 3 | 112 | 12 | 163 |
-| 360d | 2025-12-10 | 30 | 405 | 6 | 212 | 16 | 504 |
-| last720d | 2024-12-15 | 45 | 587 | 8 | 322 | 26 | 730 |
+| 30d | 2026-11-06 | 5 | 56 | 0 | 34 | 1 | 52 |
+| last60d | 2026-10-07 | 6 | 89 | 1 | 57 | 2 | 94 |
+| 90d | 2026-09-07 | 9 | 104 | 2 | 71 | 3 | 118 |
+| last180d | 2026-06-09 | 13 | 142 | 3 | 112 | 12 | 165 |
+| 360d | 2025-12-11 | 30 | 408 | 6 | 213 | 16 | 495 |
+| last720d | 2024-12-16 | 45 | 590 | 8 | 323 | 26 | 733 |
 
 ## Release assets
 
@@ -129,6 +129,20 @@ Lowest-scoring checks:
 | [lego_v5.9.0_windows_arm64.zip](https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_windows_arm64.zip) | 13.2 MiB | `native/win/arm64` |
 | [lego_v5.9.0_windows_arm64.zip.sbom.json](https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_windows_arm64.zip.sbom.json) | 344.4 KiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **58** distros on [repology.org](https://repology.org/project/lego). **5** are ✅ on the latest upstream release, **43** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `5.8.2` | ⚠️ outdated |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `5.6.0` | ⚠️ outdated |
+| Nix unstable | `5.6.0` | ⚠️ outdated |
+| Void | `5.8.2` | ⚠️ outdated |
+| Alpine edge | `5.5.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `5.8.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for lego lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lego` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -138,4 +152,4 @@ Install metadata for lego lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:07:10Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:15:35Z._
