@@ -14,15 +14,15 @@ x install lego
 
 ## Code insight
 
-Total: **206,048** lines of code across **3074** files in the top 5 languages.
+Total: **206,202** lines of code across **3076** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 178,346 | 8,305 | 41,375 | 1748 |
-| Json | 17,232 | 0 | 9 | 950 |
+| Go | 178,467 | 8,306 | 41,407 | 1750 |
+| Json | 17,253 | 0 | 9 | 950 |
 | Toml | 7,483 | 3 | 833 | 257 |
 | Xml | 2,285 | 0 | 7 | 109 |
-| Yaml | 261 | 6 | 30 | 10 |
+| Yaml | 273 | 6 | 30 | 10 |
 
 ## OpenSSF Scorecard
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,107 · **Forks**: 1,205 · **Open issues**: 1,364 · **Contributors**: 423
+- **Stars**: 10,110 · **Forks**: 1,205 · **Open issues**: 1,364 · **Contributors**: 423
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 1683 · **Open PRs**: 13 · **Closed issues**: 1288 · **Open issues**: 76 · **Commits**: 2393
+- **Releases**: 124 · **Merged PRs**: 1684 · **Open PRs**: 13 · **Closed issues**: 1289 · **Open issues**: 75 · **Commits**: 2394
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 9 | 91 | 0 | 41 | 0 | 100 |
-| last60d | 2026-10-18 | 10 | 133 | 1 | 72 | 1 | 147 |
-| 90d | 2026-09-18 | 11 | 147 | 2 | 87 | 2 | 167 |
-| last180d | 2026-06-20 | 17 | 193 | 2 | 135 | 7 | 223 |
-| 360d | 2025-12-22 | 33 | 450 | 5 | 233 | 12 | 548 |
-| last720d | 2024-12-27 | 48 | 641 | 7 | 349 | 21 | 788 |
+| 30d | 2026-11-18 | 9 | 90 | 0 | 41 | 0 | 101 |
+| last60d | 2026-10-19 | 10 | 133 | 1 | 70 | 1 | 148 |
+| 90d | 2026-09-19 | 11 | 148 | 2 | 87 | 2 | 168 |
+| last180d | 2026-06-21 | 17 | 194 | 2 | 136 | 6 | 224 |
+| 360d | 2025-12-23 | 33 | 449 | 5 | 233 | 11 | 549 |
+| last720d | 2024-12-28 | 48 | 642 | 7 | 350 | 20 | 789 |
 
 ## Release assets
 
@@ -138,4 +138,4 @@ Install metadata for lego lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T11:02:26Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:09:37Z._
