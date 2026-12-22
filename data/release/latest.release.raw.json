@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6172,
       "digest": "sha256:dcbd3bf369c7b9ab15eb7f78bb9d9b039995f74c36c90397514050ad2f631609",
-      "download_count": 3727,
+      "download_count": 4480,
       "created_at": "2026-12-14T12:57:22Z",
       "updated_at": "2026-12-14T12:57:23Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_5.10.3_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 15986602,
       "digest": "sha256:e308ec9e59ca14badeef3929e37f3d44bf374df5e516f329a53731cce68700cd",
-      "download_count": 90,
+      "download_count": 104,
       "created_at": "2026-12-14T12:57:05Z",
       "updated_at": "2026-12-14T12:57:06Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 363066,
       "digest": "sha256:8d44284c32494c85102fd79560fca5f0057d092b3544a6adcb5a9ee358b92231",
-      "download_count": 29,
+      "download_count": 39,
       "created_at": "2026-12-14T12:57:21Z",
       "updated_at": "2026-12-14T12:57:21Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_darwin_amd64.tar.gz.sbom.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 14855087,
       "digest": "sha256:ab75372b0ad6d44b1311e85b923e28732267ddd42643a4d7c796dcc799d54cc1",
-      "download_count": 671,
+      "download_count": 811,
       "created_at": "2026-12-14T12:56:53Z",
       "updated_at": "2026-12-14T12:56:55Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 363066,
       "digest": "sha256:624dd5e95b4792f59ef37bca6708210e8ae19c5b397ab9eea9a7e7522164647b",
-      "download_count": 31,
+      "download_count": 43,
       "created_at": "2026-12-14T12:57:14Z",
       "updated_at": "2026-12-14T12:57:14Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_darwin_arm64.tar.gz.sbom.json"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 14496882,
       "digest": "sha256:132e0a894d81086149f821fbc174fe56e8a8b33dcffaf774c9eb5b8b17cc1633",
-      "download_count": 20,
+      "download_count": 29,
       "created_at": "2026-12-14T12:56:43Z",
       "updated_at": "2026-12-14T12:56:45Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_386.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 362847,
       "digest": "sha256:6017650e1e4efa951ff1f4941628413b958a24f65ac9d3f91bfeee3fc661a598",
-      "download_count": 28,
+      "download_count": 38,
       "created_at": "2026-12-14T12:57:08Z",
       "updated_at": "2026-12-14T12:57:08Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_386.tar.gz.sbom.json"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 15541016,
       "digest": "sha256:b68264ce61c2e2ee7a30711d841a28a0c04d41a9b75d29bcd886dad855235de4",
-      "download_count": 35,
+      "download_count": 45,
       "created_at": "2026-12-14T12:56:52Z",
       "updated_at": "2026-12-14T12:56:53Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 363285,
       "digest": "sha256:d47c6d6dc2c2242976108389aa4db363ab0eab708a43b9f7e85246e925753468",
-      "download_count": 30,
+      "download_count": 40,
       "created_at": "2026-12-14T12:57:13Z",
       "updated_at": "2026-12-14T12:57:13Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_amd64.tar.gz.sbom.json"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 14084524,
       "digest": "sha256:2ca052d7d1450e5337e7f01f51da3f49fa27566a7f8d3d6843babb2910a46e62",
-      "download_count": 20,
+      "download_count": 31,
       "created_at": "2026-12-14T12:56:45Z",
       "updated_at": "2026-12-14T12:56:46Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_arm64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 363285,
       "digest": "sha256:b48877f408e655c7c1a73c65816da5a758631340c282c275243f3210709ef1cf",
-      "download_count": 18,
+      "download_count": 28,
       "created_at": "2026-12-14T12:57:09Z",
       "updated_at": "2026-12-14T12:57:09Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_arm64.tar.gz.sbom.json"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 14710255,
       "digest": "sha256:04c4c6bf62c90437148cd15d6ae1e40acc84d8d8d079fb420a705b950cb9f107",
-      "download_count": 18,
+      "download_count": 27,
       "created_at": "2026-12-14T12:56:45Z",
       "updated_at": "2026-12-14T12:56:47Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_armv5.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 363285,
       "digest": "sha256:133c2e4f19a1356f28999b5cf5c1c1c12d40c6ea9fb563815cde596eccfe6ad2",
-      "download_count": 16,
+      "download_count": 26,
       "created_at": "2026-12-14T12:57:10Z",
       "updated_at": "2026-12-14T12:57:10Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_armv5.tar.gz.sbom.json"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 14703815,
       "digest": "sha256:5e825caa0a083020324e0a6f5b70e0ff104d257f577a4ea766280ab7fbd4b79e",
-      "download_count": 17,
+      "download_count": 26,
       "created_at": "2026-12-14T12:56:52Z",
       "updated_at": "2026-12-14T12:56:53Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_armv6.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 363285,
       "digest": "sha256:e4526b87bfe2244612f924f47b6a489041d36ba9ffed2cb1170eb9f424099102",
-      "download_count": 16,
+      "download_count": 26,
       "created_at": "2026-12-14T12:57:13Z",
       "updated_at": "2026-12-14T12:57:14Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_armv6.tar.gz.sbom.json"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 14691285,
       "digest": "sha256:0dbaab718239cb4f876587a321090215bae42835d37e5a4fab8b996d3206fbd1",
-      "download_count": 17,
+      "download_count": 26,
       "created_at": "2026-12-14T12:56:55Z",
       "updated_at": "2026-12-14T12:56:56Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_armv7.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 363285,
       "digest": "sha256:9ac6eaf87c3c64f0d6e3a0ea8e9b80cdb65cb8b3eb115c18ca7be89990cf3229",
-      "download_count": 16,
+      "download_count": 26,
       "created_at": "2026-12-14T12:57:15Z",
       "updated_at": "2026-12-14T12:57:15Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_freebsd_armv7.tar.gz.sbom.json"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 14546381,
       "digest": "sha256:5ecc590bc1aa4d4b8e72cc90194e979ceac86bb34eb63ffbdfb64209e2d88156",
-      "download_count": 29,
+      "download_count": 46,
       "created_at": "2026-12-14T12:56:59Z",
       "updated_at": "2026-12-14T12:57:00Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_386.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 362409,
       "digest": "sha256:99f34ed5bc43eb01142843f3fc7a93bb15d9aaf530f669a255aa82421195b22b",
-      "download_count": 18,
+      "download_count": 28,
       "created_at": "2026-12-14T12:57:17Z",
       "updated_at": "2026-12-14T12:57:17Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_386.tar.gz.sbom.json"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 15575713,
       "digest": "sha256:7cc659e72831edb002a772269b8c23eddb258f620ab2b3406bda52ea3223aa24",
-      "download_count": 9103,
+      "download_count": 11645,
       "created_at": "2026-12-14T12:56:50Z",
       "updated_at": "2026-12-14T12:56:51Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_amd64.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 362847,
       "digest": "sha256:761ba54c8d3902c8abe75a561171834194138f64cc5bd4deb6dc5aa89b3f6782",
-      "download_count": 59,
+      "download_count": 74,
       "created_at": "2026-12-14T12:57:12Z",
       "updated_at": "2026-12-14T12:57:12Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_amd64.tar.gz.sbom.json"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 14123073,
       "digest": "sha256:0332bfe7917da3799c1d0e0cba9e4720bdcb757cd7bd2d25495580079be42999",
-      "download_count": 1099,
+      "download_count": 1356,
       "created_at": "2026-12-14T12:56:47Z",
       "updated_at": "2026-12-14T12:56:48Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_arm64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 362847,
       "digest": "sha256:5b64ca2902a29c900abebb33068f06f4df5f2d2a2fd28395d5b303ce7ec70407",
-      "download_count": 16,
+      "download_count": 29,
       "created_at": "2026-12-14T12:57:11Z",
       "updated_at": "2026-12-14T12:57:11Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_arm64.tar.gz.sbom.json"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 14744102,
       "digest": "sha256:c0b63e6dd7676d9b8aafcef7263ead01c9fff8534ec172fab9234cbfe3d547ae",
-      "download_count": 17,
+      "download_count": 26,
       "created_at": "2026-12-14T12:57:06Z",
       "updated_at": "2026-12-14T12:57:07Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_armv5.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 362847,
       "digest": "sha256:d13bbd0b5d66d1d48a603663d8521442168afb5aa7df64d64fd89406957b3468",
-      "download_count": 16,
+      "download_count": 26,
       "created_at": "2026-12-14T12:57:21Z",
       "updated_at": "2026-12-14T12:57:21Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_armv5.tar.gz.sbom.json"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 14734173,
       "digest": "sha256:346bcea49152cd5123ab6cf6e602885769ed6b9d131d40e8fe182d200456105b",
-      "download_count": 21,
+      "download_count": 31,
       "created_at": "2026-12-14T12:56:59Z",
       "updated_at": "2026-12-14T12:57:00Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_armv6.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 362847,
       "digest": "sha256:748b4a283130c2554ce941715e5adcaf3ca63cfcd8c55722ca90763f9d0e6894",
-      "download_count": 16,
+      "download_count": 26,
       "created_at": "2026-12-14T12:57:17Z",
       "updated_at": "2026-12-14T12:57:18Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_armv6.tar.gz.sbom.json"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 14721103,
       "digest": "sha256:cee174c4014bc5007e02edc5d3e073c80f35ff86423ba7e3b930a1cb31347eb1",
-      "download_count": 42,
+      "download_count": 59,
       "created_at": "2026-12-14T12:56:47Z",
       "updated_at": "2026-12-14T12:56:48Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_armv7.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 362847,
       "digest": "sha256:3aa5d6cf993652623b3bbd8d6a44017aed8dcc81e16adc712e24add9e2651dd3",
-      "download_count": 16,
+      "download_count": 26,
       "created_at": "2026-12-14T12:57:10Z",
       "updated_at": "2026-12-14T12:57:10Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_armv7.tar.gz.sbom.json"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 13188496,
       "digest": "sha256:c4aaca12bfdbc685d0d92d3b9f950b2453d4f4e7510c32b8320aafdd44be1149",
-      "download_count": 18,
+      "download_count": 28,
       "created_at": "2026-12-14T12:57:02Z",
       "updated_at": "2026-12-14T12:57:03Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips64le_hardfloat.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 365694,
       "digest": "sha256:b8e755ebc2ee5e2a8c51e379b0cfaaff49914cc520c78e9367b13ecf75ee0fcf",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:19Z",
       "updated_at": "2026-12-14T12:57:20Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips64le_hardfloat.tar.gz.sbom.json"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 13194604,
       "digest": "sha256:5ae45130d48f20cf174f5fa1d5138400697b0b87e4de16b01f286e31d40c3a5b",
-      "download_count": 18,
+      "download_count": 28,
       "created_at": "2026-12-14T12:56:56Z",
       "updated_at": "2026-12-14T12:56:57Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips64le_softfloat.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 365694,
       "digest": "sha256:19504eb0304d187dc1a8f0bdd5275125a564e626a330aa610a56b8acb95f72b4",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:15Z",
       "updated_at": "2026-12-14T12:57:16Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips64le_softfloat.tar.gz.sbom.json"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 13294386,
       "digest": "sha256:db7629e91e92075e135d4d02c258895f67bd84ca3a1b0ee2412c69e660e3e703",
-      "download_count": 18,
+      "download_count": 28,
       "created_at": "2026-12-14T12:57:02Z",
       "updated_at": "2026-12-14T12:57:03Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips64_hardfloat.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 365256,
       "digest": "sha256:c2cbdbf9d8322e5d5e5a787ddaaa24786d741d711c2d0882fb1a656d96d42d48",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:19Z",
       "updated_at": "2026-12-14T12:57:19Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips64_hardfloat.tar.gz.sbom.json"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 13300698,
       "digest": "sha256:8f20e89c0ecb6d1aded1a860958e1a80da9250bf67217ede46b901c5f8177666",
-      "download_count": 18,
+      "download_count": 28,
       "created_at": "2026-12-14T12:57:04Z",
       "updated_at": "2026-12-14T12:57:05Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips64_softfloat.tar.gz"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 365256,
       "digest": "sha256:b4825fc33416d75aec6f70593a8aac0af54fdda7e59423667af6b406ed7bdb5c",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:20Z",
       "updated_at": "2026-12-14T12:57:20Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips64_softfloat.tar.gz.sbom.json"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 13556286,
       "digest": "sha256:38352c0593d14bc12a907d27bdab05a3f8426926e73f05fc491db7ed5bbccd9f",
-      "download_count": 18,
+      "download_count": 28,
       "created_at": "2026-12-14T12:56:48Z",
       "updated_at": "2026-12-14T12:56:50Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mipsle_hardfloat.tar.gz"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 365256,
       "digest": "sha256:7ada0189a00e26b2dc56888a0bea9bea9f13566968d9a483bdd15032a8ad7f91",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:11Z",
       "updated_at": "2026-12-14T12:57:11Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mipsle_hardfloat.tar.gz.sbom.json"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 13551496,
       "digest": "sha256:869e9342a6c1287d3fa5fd0258fed5ea499798a23119fed541c20c3352636a34",
-      "download_count": 18,
+      "download_count": 28,
       "created_at": "2026-12-14T12:56:50Z",
       "updated_at": "2026-12-14T12:56:52Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mipsle_softfloat.tar.gz"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 365256,
       "digest": "sha256:5a9c009faa9f36582e8a82591c0803a286630c2c7ddf732416916aebef015fe0",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:12Z",
       "updated_at": "2026-12-14T12:57:13Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mipsle_softfloat.tar.gz.sbom.json"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 13620605,
       "digest": "sha256:dfce8b31f761ab7ef4866f91c88db9bed366b4af07702f54deb0b6e519b58323",
-      "download_count": 18,
+      "download_count": 28,
       "created_at": "2026-12-14T12:56:54Z",
       "updated_at": "2026-12-14T12:56:55Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips_hardfloat.tar.gz"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 364818,
       "digest": "sha256:d0fc1e47ff4b1620b26a418a5a1857d50d369e395a0bddc885e8d70e3e0ebb52",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:14Z",
       "updated_at": "2026-12-14T12:57:15Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips_hardfloat.tar.gz.sbom.json"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 13623508,
       "digest": "sha256:aab84bb1dbf1f648b3d640615d4793118b684bd533c78d4a16e1582ed1efd6a6",
-      "download_count": 18,
+      "download_count": 28,
       "created_at": "2026-12-14T12:57:00Z",
       "updated_at": "2026-12-14T12:57:01Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips_softfloat.tar.gz"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 364818,
       "digest": "sha256:53355f387313521e6912caa173cc027a34526dfb093b515df5eae508e6bb79a9",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:18Z",
       "updated_at": "2026-12-14T12:57:18Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_linux_mips_softfloat.tar.gz.sbom.json"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 14496709,
       "digest": "sha256:c905e12db77c87830d29023705e7f6b8eab21e72925001d6154f1efc2942cecf",
-      "download_count": 18,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:00Z",
       "updated_at": "2026-12-14T12:57:02Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_openbsd_386.tar.gz"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 362847,
       "digest": "sha256:7595ea9187c5137b6975e843fb98fd85cb543fa1fcd9cc0efecac3ebfb58815f",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:18Z",
       "updated_at": "2026-12-14T12:57:19Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_openbsd_386.tar.gz.sbom.json"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 15538883,
       "digest": "sha256:043f3a8da20a30a2733bee42b207512dd89c51d9be0560c2f4b0724d4dea58fd",
-      "download_count": 21,
+      "download_count": 30,
       "created_at": "2026-12-14T12:56:44Z",
       "updated_at": "2026-12-14T12:56:45Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_openbsd_amd64.tar.gz"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 363285,
       "digest": "sha256:7c6dd36fc235accfaa1a9ff1576b3fe7811dcd51214c82c0752e178e1149f183",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:09Z",
       "updated_at": "2026-12-14T12:57:09Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_openbsd_amd64.tar.gz.sbom.json"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 14091404,
       "digest": "sha256:3fe518657681cf3eec865ee925b0e74ed5f1a7184526dabfd64e37034ec4636e",
-      "download_count": 18,
+      "download_count": 28,
       "created_at": "2026-12-14T12:56:57Z",
       "updated_at": "2026-12-14T12:56:58Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_openbsd_arm64.tar.gz"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 363285,
       "digest": "sha256:429b25c1c74b8e4766fa267d17758f7f50a34b043062b1f2080b69bfe031c4e7",
-      "download_count": 16,
+      "download_count": 26,
       "created_at": "2026-12-14T12:57:16Z",
       "updated_at": "2026-12-14T12:57:17Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_openbsd_arm64.tar.gz.sbom.json"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 15544792,
       "digest": "sha256:395afe4619b51f4fd496c1baf3fe613f3662f56a49e180a07c023fb8418fc6ae",
-      "download_count": 20,
+      "download_count": 29,
       "created_at": "2026-12-14T12:56:49Z",
       "updated_at": "2026-12-14T12:56:50Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_solaris_amd64.tar.gz"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 363285,
       "digest": "sha256:3ed14267c96090713ba0369d66200a2753aaaaf945dc1d92204348ad3c6f92ca",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:11Z",
       "updated_at": "2026-12-14T12:57:12Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_solaris_amd64.tar.gz.sbom.json"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 15088506,
       "digest": "sha256:5007a89b448ee72183be5f6aede8e30fd5027f0e50727220e7ba0a497ac78f88",
-      "download_count": 75,
+      "download_count": 87,
       "created_at": "2026-12-14T12:57:04Z",
       "updated_at": "2026-12-14T12:57:05Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_windows_386.zip"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 354323,
       "digest": "sha256:db1a4305d27fda421cd9ac17ae734f0fde011f71bedda4454a170bce966c1fa5",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:20Z",
       "updated_at": "2026-12-14T12:57:21Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_windows_386.zip.sbom.json"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 15736727,
       "digest": "sha256:05a5433f6d64b1d8998e9cea2a18c78cbae1741a08ff3e2be4c34d33d88883d3",
-      "download_count": 2259,
+      "download_count": 2689,
       "created_at": "2026-12-14T12:57:07Z",
       "updated_at": "2026-12-14T12:57:08Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_windows_amd64.zip"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 354749,
       "digest": "sha256:e635fa1a7a6c825bec2ed03db671ad9aa3b8f5e2933c210a139c8da8ef22fbb2",
-      "download_count": 24,
+      "download_count": 34,
       "created_at": "2026-12-14T12:57:21Z",
       "updated_at": "2026-12-14T12:57:22Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_windows_amd64.zip.sbom.json"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 14092891,
       "digest": "sha256:63a5eb47f8bbfe17ac8fb7c7f4ffb799898b736c89476f5e881eab7880abec62",
-      "download_count": 120,
+      "download_count": 157,
       "created_at": "2026-12-14T12:56:57Z",
       "updated_at": "2026-12-14T12:56:58Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_windows_arm64.zip"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 354749,
       "digest": "sha256:e66b74c35314b9472505629f5a09a9cf3fc1ec0c6b96f28df62c2870af155467",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-14T12:57:16Z",
       "updated_at": "2026-12-14T12:57:16Z",
       "browser_download_url": "https://github.com/go-acme/lego/releases/download/v5.10.3/lego_v5.10.3_windows_arm64.zip.sbom.json"
