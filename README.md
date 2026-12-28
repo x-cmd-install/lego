@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,134 · **Forks**: 1,210 · **Open issues**: 1,375 · **Contributors**: 423
+- **Stars**: 10,137 · **Forks**: 1,209 · **Open issues**: 1,376 · **Contributors**: 423
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 1716 · **Open PRs**: 12 · **Closed issues**: 1298 · **Open issues**: 77 · **Commits**: 2426
+- **Releases**: 124 · **Merged PRs**: 1716 · **Open PRs**: 12 · **Closed issues**: 1298 · **Open issues**: 78 · **Commits**: 2426
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 8 | 109 | 1 | 45 | 2 | 98 |
-| last60d | 2026-10-28 | 10 | 152 | 2 | 71 | 3 | 158 |
-| 90d | 2026-09-28 | 10 | 177 | 3 | 94 | 4 | 193 |
-| last180d | 2026-06-30 | 17 | 222 | 3 | 142 | 8 | 247 |
-| 360d | 2026-01-01 | 33 | 478 | 6 | 241 | 12 | 575 |
-| last720d | 2025-01-06 | 48 | 671 | 8 | 358 | 21 | 819 |
+| 30d | 2026-11-28 | 7 | 104 | 1 | 41 | 3 | 98 |
+| last60d | 2026-10-29 | 9 | 152 | 2 | 71 | 4 | 158 |
+| 90d | 2026-09-29 | 10 | 177 | 3 | 94 | 4 | 193 |
+| last180d | 2026-07-01 | 17 | 220 | 3 | 139 | 8 | 247 |
+| 360d | 2026-01-02 | 33 | 478 | 6 | 241 | 13 | 575 |
+| last720d | 2025-01-07 | 48 | 671 | 8 | 357 | 22 | 819 |
 
 ## Release assets
 
@@ -138,4 +138,4 @@ Install metadata for lego lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:38:31Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:40:33Z._
