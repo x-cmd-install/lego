@@ -14,13 +14,13 @@ x install lego
 
 ## Code insight
 
-Total: **209,483** lines of code across **3132** files in the top 5 languages.
+Total: **208,950** lines of code across **3123** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 180,730 | 8,412 | 41,928 | 1778 |
-| Json | 17,589 | 0 | 9 | 975 |
-| Toml | 8,144 | 3 | 851 | 259 |
+| Go | 180,260 | 8,412 | 41,807 | 1774 |
+| Json | 17,522 | 0 | 9 | 970 |
+| Toml | 8,148 | 3 | 852 | 259 |
 | Xml | 2,285 | 0 | 7 | 109 |
 | Yaml | 294 | 6 | 34 | 11 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.10.3` (2026-12-14)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 59
 
 ## Popularity
 
-- **Stars**: 10,145 · **Forks**: 1,211 · **Open issues**: 1,378 · **Contributors**: 423
+- **Stars**: 10,143 · **Forks**: 1,210 · **Open issues**: 1,379 · **Contributors**: 423
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 1724 · **Open PRs**: 12 · **Closed issues**: 1302 · **Open issues**: 76 · **Commits**: 2434
+- **Releases**: 124 · **Merged PRs**: 1726 · **Open PRs**: 12 · **Closed issues**: 1303 · **Open issues**: 76 · **Commits**: 2436
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 5 | 99 | 1 | 37 | 2 | 106 |
-| last60d | 2026-11-02 | 9 | 155 | 1 | 72 | 2 | 166 |
-| 90d | 2026-10-03 | 10 | 185 | 2 | 97 | 3 | 201 |
-| last180d | 2026-07-05 | 17 | 227 | 3 | 140 | 6 | 255 |
-| 360d | 2026-01-06 | 33 | 483 | 5 | 243 | 12 | 583 |
-| last720d | 2025-01-11 | 48 | 676 | 8 | 359 | 21 | 825 |
+| 30d | 2026-12-03 | 5 | 100 | 1 | 38 | 2 | 108 |
+| last60d | 2026-11-03 | 9 | 157 | 1 | 71 | 2 | 168 |
+| 90d | 2026-10-04 | 10 | 187 | 2 | 98 | 3 | 203 |
+| last180d | 2026-07-06 | 17 | 229 | 3 | 141 | 6 | 257 |
+| 360d | 2026-01-07 | 33 | 483 | 5 | 244 | 12 | 585 |
+| last720d | 2025-01-12 | 48 | 678 | 8 | 360 | 21 | 826 |
 
 ## Release assets
 
@@ -138,4 +138,4 @@ Install metadata for lego lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:57:33Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:30:09Z._
